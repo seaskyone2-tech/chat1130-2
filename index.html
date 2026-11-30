@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2022 개정 교육과정 · 초등학교 핵심 요약</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="slides.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header class="top"><a class="brand" href="#">초등 교육과정</a><nav aria-label="페이지 메뉴"><a href="#summary">요약 슬라이드</a><a href="#video">영상 보기</a></nav></header>
+<main>
+<section class="hero" aria-labelledby="title">
+<div class="hero-copy">
+<p class="label">초등학교 교사용 핵심 요약</p>
+<h1 id="title">2022 개정<br>교육과정</h1>
+<p class="intro">학년군별 적용 일정부터 학교자율시간, 수업과 평가까지 살펴보세요.</p>
+<div class="actions"><a class="button primary" href="#summary">요약 살펴보기</a><a class="button secondary" href="assets/summary.pptx" download="2022 개정 교육과정 핵심 요약.pptx">PPT 내려받기</a></div>
+</div>
+<div class="art"><img src="assets/video-cover.png" alt=""></div>
+</section>
+<section class="section" id="summary" aria-labelledby="summary-title">
+<h2 id="summary-title">요약 슬라이드</h2>
+<div class="viewer">
+<nav class="topics" aria-label="슬라이드 목차" id="topics"></nav>
+<div class="reader">
+<div class="slide" id="slide" aria-labelledby="slide-title"></div>
+<div class="controls"><button type="button" id="prev">이전</button><span id="page" aria-live="polite"></span><button type="button" id="next">다음</button></div>
+</div>
+</div>
+<noscript><p>슬라이드를 탐색하려면 자바스크립트를 켜거나 위의 PPT를 내려받으세요.</p></noscript>
+</section>
+<section class="section video-section" id="video" aria-labelledby="video-title">
+<h2 id="video-title">핵심 요약 영상</h2>
+<video controls playsinline preload="metadata" poster="assets/video-cover.png" aria-label="2022 개정 교육과정 핵심 요약 모션그래픽">
+<source src="assets/overview.mp4" type="video/mp4">
+</video>
+<a class="media-link" href="assets/overview.mp4">MP4 파일 열기</a>
+</section>
+</main>
+<footer>자료 출처 · 교육부 고시 제2022-33호 [별책 1] 및 총론 시안 개발 연구보고서</footer>
+</body>
+</html>
